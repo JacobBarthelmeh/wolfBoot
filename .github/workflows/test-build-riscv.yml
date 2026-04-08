@@ -24,6 +24,10 @@ jobs:
         with:
           submodules: true
 
+      - name: Update wolfSSL to latest master
+        run: |
+          cd lib/wolfssl && git fetch origin master && git checkout origin/master && cd ../..
+
       - uses: actions/checkout@v4
         if: ${{ inputs.arch == 'riscv' }}
         with:

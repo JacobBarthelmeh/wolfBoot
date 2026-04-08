@@ -50,6 +50,10 @@ jobs:
         with:
           submodules: true
 
+      - name: Update wolfSSL to latest master
+        run: |
+          cd lib/wolfssl && git fetch origin master && git checkout origin/master && cd ../..
+
       # Lock down network/runner
       # See https://github.com/step-security/harden-runner/releases
       # Currently only supported on Ubuntu

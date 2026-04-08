@@ -30,6 +30,10 @@ jobs:
         with:
           submodules: true
 
+      - name: Update wolfSSL to latest master
+        run: |
+          cd lib/wolfssl && git fetch origin master && git checkout origin/master && cd ../..
+
       - name: Build tools
         shell: msys2 {0}
         run: |

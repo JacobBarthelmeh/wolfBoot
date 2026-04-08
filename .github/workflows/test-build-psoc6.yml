@@ -45,6 +45,10 @@ jobs:
       - name: Trust workspace
         run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
 
+      - name: Update wolfSSL to latest master
+        run: |
+          cd lib/wolfssl && git fetch origin master && git checkout origin/master && cd ../..
+
       - name: Patch cy_syslib.c to declare cy_delay32kMs
         run: |
           # Add extern declaration for cy_delay32kMs directly in cy_syslib.c

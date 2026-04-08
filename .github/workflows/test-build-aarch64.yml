@@ -25,6 +25,10 @@ jobs:
         with:
           submodules: true
 
+      - name: Update wolfSSL to latest master
+        run: |
+          cd lib/wolfssl && git fetch origin master && git checkout origin/master && cd ../..
+
       - name: Workaround for sources.list
         run: |
             # Replace sources

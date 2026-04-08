@@ -39,6 +39,10 @@ jobs:
       - name: Trust workspace
         run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
 
+      - name: Update wolfSSL to latest master
+        run: |
+          cd lib/wolfssl && git fetch origin master && git checkout origin/master && cd ../..
+
       - name: make clean
         run: |
           make keysclean && make -C tools/keytools clean && rm -f include/target.h

@@ -16,6 +16,10 @@ jobs:
         with:
           submodules: true
 
+      - name: Update wolfSSL to latest master
+        run: |
+          cd lib/wolfssl && git fetch origin master && git checkout origin/master && cd ../..
+
       - name: Select config
         run: |
           cp config/examples/nrf52840.config .config && make include/target.h SIGN=NONE

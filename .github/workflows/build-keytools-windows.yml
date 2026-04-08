@@ -19,6 +19,10 @@ jobs:
       with:
         submodules: true
 
+    - name: Update wolfSSL to latest master
+      run: |
+        cd lib/wolfssl && git fetch origin master && git checkout origin/master && cd ../..
+
     # Step 2: Setup MSBuild
     - name: Setup MSBuild
       uses: microsoft/setup-msbuild@v1
