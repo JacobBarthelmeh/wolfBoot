@@ -2,7 +2,7 @@ name: Test parsing tools (elf and fdt)
 
 on:
   push:
-    branches: [ 'master', 'main', 'release/**' ]
+    branches: [ 'master', 'main', 'release/**', 'CI' ]
   pull_request:
     branches: [ '*' ]
 

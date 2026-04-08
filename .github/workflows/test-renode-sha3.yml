@@ -2,7 +2,7 @@ name: Renode Automated multi SHA algorithms
 
 on:
   push:
-    branches: [ 'master', 'main', 'release/**' ]
+    branches: [ 'master', 'main', 'release/**', 'CI' ]
   pull_request:
     branches: [ '*' ]
 

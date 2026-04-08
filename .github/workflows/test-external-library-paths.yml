@@ -2,7 +2,7 @@ name: Test External Library Paths
 
 on:
   push:
-    branches: [ 'master', 'main', 'release/**' ]
+    branches: [ 'master', 'main', 'release/**', 'CI' ]
   pull_request:
     branches: [ '*' ]
   workflow_dispatch:

@@ -2,7 +2,7 @@ name: Test PIC32CZ and PIC32CK Build
 
 on:
   push:
-    branches: [ 'master', 'main', 'release/**' ]
+    branches: [ 'master', 'main', 'release/**', 'CI' ]
   pull_request:
     branches: [ '*' ]
 

@@ -2,7 +2,7 @@ name: Test for scattered elf validation
 
 on:
   push:
-    branches: [ 'master', 'main', 'release/**' ]
+    branches: [ 'master', 'main', 'release/**', 'CI' ]
   pull_request:
     branches: [ '*' ]
 

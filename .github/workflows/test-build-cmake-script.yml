@@ -5,7 +5,7 @@
 name: wolfboot CMake Script
 on:
   push:
-    branches: [ 'master', 'main', 'release/**' ]
+    branches: [ 'master', 'main', 'release/**', 'CI' ]
   pull_request:
     branches: [ "*" ]
 
